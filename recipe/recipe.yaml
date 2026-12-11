@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.8.0"
+  version: "0.8.1"
 
 package:
   name: parakeet-mlx
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/parakeet-mlx/parakeet_mlx-${{ version }}.tar.gz
-  sha256: 87e9e4713e2995374eb22b35a5dacc47528ff7513610cabd732d6d95dbb51039
+  sha256: a7518a7c679c5c50c5f15d3cefb024497bf5e2503c2a56b5a8e014f58b1bf163
 
 build:
   number: 0
